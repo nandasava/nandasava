@@ -87,15 +87,15 @@ I believe in **automation and consistency**. This profile updates **every hour**
 
 
 <!-- DAILY_QUOTE_START -->
-**Daily Coding Quote:** *Curiosity is not the absence of ignorance, but the triumph over it. – Yukihiro Matsumoto*
+**Daily Coding Quote:** *In the middle of difficulty lies innovation. – Jeff Bezos*
 
-*Updated: November 29, 2026 at 05:15 UTC*
+*Updated: November 30, 2026 at 05:51 UTC*
 <!-- DAILY_QUOTE_END -->
 
 <!-- LEARNING_START -->
-**📚 Currently Learning:** 🧩 Compiler design basics
+**📚 Currently Learning:** 🧠 Rust for systems programming
 <!-- LEARNING_END -->
 
 <!-- PROJECT_START -->
-**⭐ Project Highlight:** 🚀 [Project One](https://github.com/nandasava/project-one) — short one-line description
+**⭐ Project Highlight:** 🚀 [Project Two](https://github.com/nandasava/project-two) — short one-line description
 <!-- PROJECT_END -->
