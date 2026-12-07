@@ -87,15 +87,15 @@ I believe in **automation and consistency**. This profile updates **every hour**
 
 
 <!-- DAILY_QUOTE_START -->
-**Daily Coding Quote:** *A man who dares to waste one hour of time has not discovered the value of potential. – Albert Einstein*
+**Daily Coding Quote:** *I have not failed. I've just found 10,000 ways that won't work. – Mark Zuckerberg*
 
-*Updated: December 06, 2026 at 05:30 UTC*
+*Updated: December 07, 2026 at 05:53 UTC*
 <!-- DAILY_QUOTE_END -->
 
 <!-- LEARNING_START -->
-**📚 Currently Learning:** 🧠 Rust for systems programming
+**📚 Currently Learning:** 🔐 Web3 security & smart contract auditing
 <!-- LEARNING_END -->
 
 <!-- PROJECT_START -->
-**⭐ Project Highlight:** 🚀 [Project Two](https://github.com/nandasava/project-two) — short one-line description
+**⭐ Project Highlight:** 🚀 [Project Three](https://github.com/nandasava/project-three) — short one-line description
 <!-- PROJECT_END -->
