@@ -87,15 +87,15 @@ I believe in **automation and consistency**. This profile updates **every hour**
 
 
 <!-- DAILY_QUOTE_START -->
-**Daily Coding Quote:** *The journey of a thousand miles begins with one breath. – George Bernard Shaw*
+**Daily Coding Quote:** *Great minds discuss ideas; average minds discuss events; small minds discuss people. – Friedrich Nietzsche*
 
-*Updated: December 20, 2026 at 03:23 UTC*
+*Updated: December 21, 2026 at 03:44 UTC*
 <!-- DAILY_QUOTE_END -->
 
 <!-- LEARNING_START -->
-**📚 Currently Learning:** ☁️ Distributed systems design
+**📚 Currently Learning:** 🕵️ Offensive security & CTF challenges
 <!-- LEARNING_END -->
 
 <!-- PROJECT_START -->
-**⭐ Project Highlight:** 🚀 [Project One](https://github.com/nandasava/project-one) — short one-line description
+**⭐ Project Highlight:** 🚀 [Project Two](https://github.com/nandasava/project-two) — short one-line description
 <!-- PROJECT_END -->
