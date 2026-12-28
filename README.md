@@ -87,15 +87,15 @@ I believe in **automation and consistency**. This profile updates **every hour**
 
 
 <!-- DAILY_QUOTE_START -->
-**Daily Coding Quote:** *Strive not to be a success, but rather to be of impact. – Albert Einstein*
+**Daily Coding Quote:** *I have not failed. I've just found 10,000 ways that won't proceed. – Isaac Newton*
 
-*Updated: December 27, 2026 at 03:58 UTC*
+*Updated: December 28, 2026 at 04:27 UTC*
 <!-- DAILY_QUOTE_END -->
 
 <!-- LEARNING_START -->
-**📚 Currently Learning:** 🕵️ Offensive security & CTF challenges
+**📚 Currently Learning:** ⚙️ Kubernetes & container orchestration
 <!-- LEARNING_END -->
 
 <!-- PROJECT_START -->
-**⭐ Project Highlight:** 🚀 [Project Two](https://github.com/nandasava/project-two) — short one-line description
+**⭐ Project Highlight:** 🚀 [Project Three](https://github.com/nandasava/project-three) — short one-line description
 <!-- PROJECT_END -->
